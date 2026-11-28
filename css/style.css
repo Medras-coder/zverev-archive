@@ -137,6 +137,9 @@ p{margin:0 0 14px}
     object-position: top;
     display: block
 }
+.p-logo{display:flex;align-items:center;text-align:center;margin-bottom:14px}
+.p-logo p{margin-bottom:0px}
+.p-logo img{display:inline-block;height:16px;width:16px;text-align:center;margin-top:9px;margin-bottom:9px}
 .rights-copy h2{font-size:34px}
 .rights-panel{background:rgba(229,229,204,.55);border:1px solid #c9c8a9;border-radius:18px;padding:22px;margin-top:25px}
 .rights-panel h3{color:var(--green)}
