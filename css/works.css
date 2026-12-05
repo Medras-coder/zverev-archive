@@ -7,6 +7,7 @@
 .reader {
     width: min(100% - 60px, 1050px);
     margin: 50px auto 80px;
+    background: #fbf5e9;
 }
 
 /* Заголовок произведения */
@@ -43,7 +44,7 @@
 .work-text {
     max-width: 900px;
     margin: 0 auto;
-    color: #29271f;
+    color: #28291e;
     font-family: Georgia, "Times New Roman", serif;
 }
 
@@ -93,6 +94,7 @@
     margin-top: 55px;
     padding-top: 25px;
     border-top: 1px solid #a39a70;
+    background: #f5eddd;
 }
 
 .reader-navigation button {
