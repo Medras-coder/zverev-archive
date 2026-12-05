@@ -2,12 +2,18 @@
 /* ========================================
    READER — СТРАНИЦА ЧТЕНИЯ ПРОИЗВЕДЕНИЙ
 ======================================== */
-
+.body {
+    background: #fbf5e9;
+    color: #28291e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+    margin: 0;
+}
 /* Основной контейнер */
 .reader {
     width: min(100% - 60px, 1050px);
     margin: 50px auto 80px;
-    background: #fbf5e9;
 }
 
 /* Заголовок произведения */
