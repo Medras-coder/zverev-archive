@@ -45,6 +45,9 @@ async function loadPage(page) {
 
     currentPage = page;
 
+    document.getElementById("header-page-number").textContent =
+        `${currentPage} часть`;
+
     document.getElementById("page-number").textContent =
         `${currentPage} / ${totalPages}`;
 

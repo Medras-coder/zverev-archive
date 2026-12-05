@@ -18,6 +18,14 @@ body {
     margin-bottom: 45px;
 }
 
+.reader-header a{
+    text-decoration:none;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #625c43;
+}
+
 .reader-header h1 {
     font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(32px, 4vw, 52px);
